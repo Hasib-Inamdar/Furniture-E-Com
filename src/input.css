@@ -45,7 +45,7 @@
     @apply md:flex text-left flex-col justify-center items-start px-6 
 }
 .h2-styling{
-    @apply font-normal md:text-5xl my-5
+    @apply font-normal md:text-5xl md:my-5 my-2
     text-3xl
 }
 
