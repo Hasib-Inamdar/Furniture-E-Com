@@ -41,6 +41,9 @@
     @apply  md:text-left text-center flex flex-col justify-center md:items-start items-center px-6 
 }
 
+.feat-txt-styling-desktop{
+    @apply md:flex text-left flex-col justify-center items-start px-6 
+}
 .h2-styling{
     @apply font-normal md:text-5xl my-5
     text-3xl

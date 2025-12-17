@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nooni</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="relative">
+        <div class="bg-transparent absolute z-50 w-full">
+            <div id="offer-bar" class="bg-black text-white p-2">
+                <p class="text-center">Up to 40% off Best-Selling Furniture. <u>Shop Now</u></p>
+            </div>
+            <!-- Nav Bar section -->
+            <nav class="flex justify-between items-center md:p-10 p-3">
+                <div id="logo-cnt" class="w-28 h-fit mx-4">
+                    <img src="../media/logo-white.png" alt="noon'si" class="w-[inherit]">
+                </div>
+                <div class="flex justify-between items-center md:hidden gap-2" id="mobile-menu" >
+                        <p>🔍</p>
+                        <p>❤️</p>
+                        <p>🛒</p>
+                        <p>☰</p>
+                    </div>
+                <div class="desktop-menu hidden md:block bg-transparent text-white">
+                    <div class="menu-list flex justify-evenly items-center gap-4">
+                        <p class="hover:font-bold">Home</p>
+                        <p class="hover:font-bold">Shop</p>
+                        <p class="hover:font-bold">Product</p>
+                        <p class="hover:font-bold">About us</p>
+                        <p class="hover:font-bold">Contact</p>
+                        <p class="hover:font-bold">Blog</p>
+                    </div>
+                </div>
+                <div class="search-icon md:block hidden">
+                    <p class="mr-10">🔍</p>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Background video section implementation -->
+        <div class="banner-cnt">
+            <div class="banner-sec relative h-screen overflow-hidden">
+                <video
+                    class="absolute inset-0 w-full h-full object-cover z-0"
+                    autoplay
+                    muted
+                    playsinline
+                >
+                    <source src="../media/video-furniture-2.mp4" type="video/mp4" />
+                </video>
+                <!-- background overlay for the darknes -->
+                <div class="absolute inset-0 bg-black/50 z-10"></div>
+                <!-- textual content of the banner -->
+                <div class="absolute inset-0 flex items-center justify-center z-20">
+                    <div class="text-center text-white">
+                    <h1 class="text-5xl font-bold">Furniture Sets & Collections</h1>
+                    <p class="mt-4 text-xl">
+                        Best Selling Pieces Of Furniture - Free Shipping
+                    </p>
+                    <button class="mt-6 bg-white text-black px-6 py-3 rounded-full">
+                        Explore
+                    </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-margin-x">
+        <div class="sale-sec mt-16 md:mt-20">
+            <!-- Deals and count down section -->
+            <div class="flex flex-col items-center desktop-countdown-styling  ">
+                <div class="md:flex md:items-center md:justify-between md:gap-8 ">
+                    <div>
+                        <h2 class="h3-styling">Deal of the week</h2>
+                    </div>
+                    <!-- Countdown -->
+    
+                    <div class="bg-black text-white flex items-center justify-evenly gap-4 w-fit px-5 py-[2]">
+                        <div class="counter-number-flex" data-hours="15">
+                            <div>
+                                <span class="font-extrabold text-lg">14</span>
+                            </div>
+                            <div>hours</div>
+                        </div>
+                        <span class="dots">:</span>
+                        <div class="counter-umber-flex" >
+                            <div>
+                                <span class="font-extrabold text-lg">41</span>
+                            </div>
+                            <div>mins</div>
+                        </div>
+                        <span class="dots">:</span>
+                        <div class="counter-umber-flex" data-seconds="21">
+                            <div>
+                                <span class="font-extrabold text-lg">43</span>
+                            </div>
+                            <div>secs</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:block hidden"><button>See All &gt; &gt;</button></div>
+            </div>
+
+            <!--Deal Product List section -->
+            <div class="item-list-mobile item-list-desktop">
+
+                <!-- ITEM START -->
+                <div class="item group">
+                    <!-- image and add to car section -->
+                    <div>
+                        <div class="img-cnt overflow-hidden">
+                            <img src="../media/01-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                        </div>
+                        <div class="add-to-cart ">
+                            <p>Add to cart</p>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                        <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                        <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                    </div>
+                </div>
+                <!-- ITEM END -->
+                 <!-- ITEM START -->
+                <div class="item group">
+                    <!-- image and add to car section -->
+                    <div>
+                        <div class="img-cnt overflow-hidden">
+                            <img src="../media/26-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                        </div>
+                        <div class="add-to-cart ">
+                            <p>Add to cart</p>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                        <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                        <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                    </div>
+                </div>
+                <!-- ITEM END -->
+                 <!-- ITEM START -->
+                <div class="item group">
+                    <!-- image and add to car section -->
+                    <div>
+                        <div class="img-cnt overflow-hidden">
+                            <img src="../media/23-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                        </div>
+                        <div class="add-to-cart ">
+                            <p>Add to cart</p>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                        <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                        <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                    </div>
+                </div>
+                <!-- ITEM END -->
+                 <!-- ITEM START -->
+                <div class="item group">
+                    <!-- image and add to car section -->
+                    <div>
+                        <div class="img-cnt overflow-hidden">
+                            <img src="../media/21-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                        </div>
+                        <div class="add-to-cart ">
+                            <p>Add to cart</p>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                        <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                        <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                    </div>
+                </div>
+                <!-- ITEM END -->
+
+                <div class="md:hidden col-span-2 text-center m-auto px-3 py-2 border-2 border-gray-700 w-fit">
+                    <p>SEE ALL</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Secition -->
+        <div class="featured-sec feat-desktop-styling main-margin-x mt-16 md:mt-20">
+            <!-- Image section -->
+            <div class="f-img">
+                <img src="../media/banner-7.jpg" alt="">
+            </div>
+            <!-- Text Content section -->
+            <div class="txt-cnt feat-txt-styling">
+                <p class="text-lg">ENJOY FREE SHIPPING</p>
+                <h2 class="h2-styling">The Best<br/>Cabinets & Chests</h2>
+                <button><u>SHOP NOW</u></button>
+            </div>
+            <!-- For the DESKTOP view -->
+            <!-- Text Content section -->
+
+            <div class="txt-cnt hidden md:flex flex-col justify-center items-start text-left px-6 ">
+                <p class="text-lg">NEW PRODUCTS</p>
+                <h2 class="h2-styling">The Chair Collection</h2>
+                <button ><u>SHOP NOW extra</u></button>
+            </div>
+            <!-- Image section -->
+            <div class="f-img md:block hidden">
+                <img src="../media/banner-8.jpg" alt="">
+            </div>
+
+            <!-- Mobile view -->
+             <!-- Image section -->
+            <div class="f-img md:hidden">
+                <img src="../media/banner-8.jpg" alt="">
+            </div>
+            <!-- Text Content section -->
+            <div class="txt-cnt feat-txt-styling md:hidden">
+                <p class="text-lg">NEW PRODUCTS</p>
+                <h2 class="h2-styling">The Chair Collection</h2>
+                <button><u>SHOP NOWSSSS</u></button>
+            </div>
+        </div>
+
+        <!-- Page Divider For Mobile -->
+        <div class="md:hidden main-margin-x mt-8 p-4 page-divider h-96 bg-[url('../media/banner-4-mobile-1.jpg')] bg-cover bg-center">
+            <div class="textual-sec page-div-styling">
+                <p class="text-lg">ENJOY FREE SHIPPING</p>
+                <h2 class="h2-styling  text-center">The Best<br/>Cabinets & Chests</h2>
+                <button><u>SHOP NOW</u></button>
+            </div>
+            <div class="blank-sec w-1/2 h-1/2"></div>
+        </div>
+
+        <!-- Page Divider For Desktop -->
+        <div class="md:flex justify-between items-center hidden main-margin-x mt-8 p-4 page-divider h-96 bg-[url('../media/banner-4-1.jpg')] bg-cover bg-center">
+            <div class="blank-sec w-1/2 h-1/2"></div>
+            <div class="textual-sec page-div-styling">
+                <p class="text-lg uppercase">Furniture - Lighting</p>
+                <h2 class="h2-styling text-center">Modern & Contemporary Furniture</h2>
+                <button><u>SHOP NOW</u></button>
+            </div>
+        </div>
+    </main>
+
+
+
+</body>
+</html>
