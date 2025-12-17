@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 .h3-styling{
-    @apply font-bold text-2xl uppercase
+    @apply font-bold text-lg md:text-2xl uppercase
 
 }
 .counter-number-flex{
@@ -51,4 +51,16 @@
 
 .page-div-styling{
     @apply flex flex-col items-center justify-start
+}
+
+.brand-logos{
+    @apply grid auto-cols-[10rem] grid-flow-col gap-9 md:gap-16 overflow-x-auto px-5 py-10 md:justify-center
+}
+
+.brand-logo-cnt{
+    @apply w-52 h-fit
+}
+
+.social-logo{
+    @apply w-8 h-fit
 }
