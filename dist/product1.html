@@ -4,9 +4,287 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nooni-Product 1</title>
-    
+    <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<script src="https://kit.fontawesome.com/e5e8af5c0b.js" crossorigin="anonymous"></script>
+
+<body class="product-page">
+    <!-- Header section -->
+    <header class="">
+        <div class="z-50 w-full">
+            <div id="offer-bar" class="bg-black text-white p-2">
+                <p class="text-center">Up to 40% off Best-Selling Furniture. <u>Shop Now</u></p>
+            </div>
+            <!-- Nav Bar section -->
+            <nav class="flex justify-between items-center md:p-10 p-3">
+                <div id="logo-cnt" class="w-28 h-fit mx-4">
+                    <img src="../media/logo-black.png" alt="noon'si" class="w-[inherit]">
+                </div>
+                <div class="flex justify-between items-center md:hidden gap-2 text-gray-950" id="mobile-menu" >
+                        <p><i class="fa-solid fa-magnifying-glass"></i></p>
+                        <p><i class="fa-regular fa-heart"></i></p>
+                        <p><i class="fa-solid fa-cart-shopping"></i>    </p>
+                        <p><i class="fa-solid fa-bars"></i></p>
+                    </div>
+                <div class="desktop-menu hidden md:block text-black">
+                    <div class="menu-list flex justify-evenly items-center gap-4">
+                        <p class="hover:font-bold"><a href="./product1.html"></a> Home</p>
+                        <p class="hover:font-bold">Shop</p>
+                        <p class="hover:font-bold">Product</p>
+                        <p class="hover:font-bold">About us</p>
+                        <p class="hover:font-bold">Contact</p>
+                        <p class="hover:font-bold">Blog</p>
+                    </div>
+                </div>
+                <div class="search-icon md:block hidden">
+                    <p class="mr-10"><i class="fa-solid fa-magnifying-glass text-black"></i></p>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Product Address -->
+    <div class="text-center mb-4">
+        <p><span class="text-gray-400"> Home/Shop/New & Now/New Arrivals</span>/Led Steel Floor Lamp</p>
+    </div>
+
+    <!-- Product Details -->
+    <div class="md:grid md:grid-cols-12 mx-3">
+        <!-- Current Product Gallery -->
+        <div class=" hidden md:flex md:flex-col md:justify-evenly md:items-center gap-2 md:col-span-2" id="desktop-visible">
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+        </div>
+
+        <!-- Product Main Image -->
+        <div class=" col-span-12 md:col-span-5 h-full w-full" id="main-zoom-img">
+            <img src="../media/01-450x572.jpg" class="h-[inherit] w-full object-cover" alt="">
+        </div>
+
+        <!-- Current Product Gallery (For Mobile) -->
+        <div class="md:hidden col-span-12 flex justify-evenly items-center gap-3 " id="mobile-visible">
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+            <div class="crnt-prd-gal">
+                <img src="../media/01-450x572.jpg" alt="" srcset="">
+            </div>
+        </div>
+
+        <!-- Product Detailes -->
+        <div class="  col-span-12 md:col-span-5 flex flex-col justify-evenly md:ml-[40px]">
+            <h1 class="h2-styling">Led Steel Floor Lamp</h1>
+            <!-- start and stocks -->
+            <div class="flex justify-between">
+                <div class="starts">
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <div class="stock ">
+                    Stock: <span class="text-green-400">95 in stock</span>
+                </div>
+            </div>
+
+            <!-- Counter section -->
+            <!-- <div class="counter-sec">
+
+            </div> -->
+            <div class="bg-black text-white flex items-center justify-evenly gap-4 w-fit px-5 py-[2]">
+                        <div class="counter-number-flex" data-hours="15">
+                            <div>
+                                <span class="font-extrabold text-lg">14</span>
+                            </div>
+                            <div>hours</div>
+                        </div>
+                        <span class="dots">:</span>
+                        <div class="counter-umber-flex" >
+                            <div>
+                                <span class="font-extrabold text-lg">41</span>
+                            </div>
+                            <div>mins</div>
+                        </div>
+                        <span class="dots">:</span>
+                        <div class="counter-umber-flex" data-seconds="21">
+                            <div>
+                                <span class="font-extrabold text-lg">43</span>
+                            </div>
+                            <div>secs</div>
+                        </div>
+                    </div>
+
+            <!-- Price section -->
+            <div class="pric-sec">
+                <p><span class="h2-styling">$299</span> <s class="text-gray-500">$429</s> <span class="text-red-500">(-30%)</span></p>
+            </div>
+
+            <!-- Product Description -->
+            <div class="prd-dis">
+                <p>Aliquam condimentum dictum gravida. Sed eu odio id lorem fermentum faucibus. Cras tempor semper ligula.</p>
+            </div>
+
+            <!-- Button Sections -->
+            <div class="btn-sec grid grid-cols-12">
+                <!-- Quantity increase btn -->
+                <div class="qnt-btn col-span-4 flex justify-between items-center bg-gray-300 h-16">
+                    <p class="hover:bg-gray-400 p-6">-</p>
+                    <p>1</p>
+                    <p class="hover:bg-gray-400 p-6">+</p>
+                </div>
+                <div class="addToCartBtn col-span-8 flex justify-center items-center ">
+                    <p>Add To Cart</p>
+                </div>
+                <div class="buy-now col-span-12">
+                    <p>Buy Now</p>
+                </div>
+            </div>
+
+            <!-- Social and wishlist btns -->
+             <!-- Need to work on it -->
+        </div>
+
+    </div>
+
+    <!-- Related Products -->
+    <div class="mt-4">
+        <div class="flex items-center justify-between">
+                        <div>
+                            <h2 class="h3-styling uppercase">Related Products</h2>
+                        </div>
+        </div>
+        <!--Deal Product List section -->
+                <div class="item-list-mobile item-list-desktop">
     
+                    <!-- ITEM START -->
+                    <div class="item group">
+                        <!-- image and add to car section -->
+                        <div>
+                            <div class="img-cnt overflow-hidden">
+                                <img src="../media/01-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                            </div>
+                            <div class="add-to-cart ">
+                                <p>Add to cart</p>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                            <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                            <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                        </div>
+                    </div>
+                    <!-- ITEM END -->
+                     <!-- ITEM START -->
+                    <div class="item group">
+                        <!-- image and add to car section -->
+                        <div>
+                            <div class="img-cnt overflow-hidden">
+                                <img src="../media/26-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                            </div>
+                            <div class="add-to-cart ">
+                                <p>Add to cart</p>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                            <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                            <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                        </div>
+                    </div>
+                    <!-- ITEM END -->
+                     <!-- ITEM START -->
+                    <div class="item group">
+                        <!-- image and add to car section -->
+                        <div>
+                            <div class="img-cnt overflow-hidden">
+                                <img src="../media/23-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                            </div>
+                            <div class="add-to-cart ">
+                                <p>Add to cart</p>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                            <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                            <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                        </div>
+                    </div>
+                    <!-- ITEM END -->
+                     <!-- ITEM START -->
+                    <div class="item group">
+                        <!-- image and add to car section -->
+                        <div>
+                            <div class="img-cnt overflow-hidden">
+                                <img src="../media/21-450x572.jpg" alt="" class="group-hover:scale-105 transition-all duration-200">
+                            </div>
+                            <div class="add-to-cart ">
+                                <p>Add to cart</p>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <p class="text-xs text-red-500 uppercase">Sale Off 30%</p>
+                            <p id="item-name">Wood Outdoor Adirondack Chair</p>
+                            <p id="item-price"><b>$1,200</b><span class="mx-2 text-gray-400"><s> $1,450 </s></span></p>
+                        </div>
+                    </div>
+                    <!-- ITEM END -->
+    
+                    <div class="md:hidden col-span-2 text-center m-auto px-3 py-2 border-2 border-gray-700 w-fit">
+                        <p>SEE ALL</p>
+                    </div>
+                </div>
+    </div>
+    <!-- Footer -->
+         <footer class=" main-margin-x flex md:block flex-col justify-between items-center gap-5 mt-[50px]">
+            <div class="flex justify-evenly items-center flex-col gap-4 text-center my-[30px] mx-[12px]">
+                <h3 class="h3-styling">SIGN UP FOR EMAILS</h3>
+                <p>Enjoy 15% off* your first order when you sign up to our newsletter</p>
+                <div class="inpt-sec md:w-[50%] flex justify-center items-center gap-0 ">
+                    <input type="email" placeholder="Your e-mail address" class="placeholder-gray-600 bg-gray-200 md:w-[70%] p-2 md:px-10"name>
+                    <button class="bg-black  text-center hover:bg-red-500 text-white transition-all py-2 px-4">SUBSCRIBE</button>
+                </div>
+                <div class="social-logos flex justify-evenly items-center w-52">
+                    <div class="social-logo">
+                        <img src="../media/instagram.png" alt="" srcset="" class="w-full h-auto">
+                    </div>
+                    <div class="social-logo">
+                        <img src="../media/facebook.png" alt="" srcset="">
+                    </div>
+                    <div class="social-logo">
+                        <img src="../media/twitter.png" alt="" srcset="">
+                    </div>
+                </div>
+            </div>
+            <div class=" w-[100%]">
+                <div class="h-[2px] w-[100%] bg-black opacity-55 my-[8px]"></div>
+                <div class="text-gray-500 cpy-wrt flex md:flex-row flex-col justify-between items-center ">
+                    
+                    <p>&copy;Nooni.All Rights Reserved.</p>
+                    <div class="flex justify-evenly items-center gap-4">
+                        <p>Privacy Policy</p>
+                        <p>Help</p>
+                        <p>FAQs</p>
+                    </div>
+                </div>
+            </div>
+         </footer>
+        
 </body>
 </html>

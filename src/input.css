@@ -2,6 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
+@import url("../src/product1.css");
+
 .h3-styling{
     @apply font-bold text-lg md:text-2xl uppercase
 
@@ -63,4 +65,19 @@
 
 .social-logo{
     @apply w-8 h-fit
+}
+
+.product-page .crnt-prd-gal{
+    @apply w-32 h-auto overflow-hidden 
+
+}
+
+
+.product-page .addToCartBtn{
+    @apply text-center uppercase font-bold text-xl hover:bg-red-500 text-white bg-black transition-all duration-200
+}
+
+.product-page .buy-now{
+    @apply flex justify-center items-center border-2 hover:border-red-500 hover:text-red-500 border-black text-black p-5
+    mt-4
 }
